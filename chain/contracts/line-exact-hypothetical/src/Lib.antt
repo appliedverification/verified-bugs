@@ -1,0 +1,89 @@
+-- The same one-line contract. Code: a HYPOTHETICAL 7.84.0 with ++counter changed
+-- to counter++ and nothing else. curl never shipped this.
+-- Expected: ADMITTED, while `escape` shows six stages accepted across three lines.
+from Prim.Native.Nat use ℕ, zero, suc
+from native.Bool use leb
+from std.Bool use cond
+from std.Path use refl, ◌≡◌
+
+-- Arbitrary finite traces. A boundary starts another header on this request.
+data Events : Type 0 where
+  end : Events
+  boundary : Events → Events
+  stage : Events → Events
+
+-- Record every successful insertion before success or the first refusal.
+data Result : Type 0 where
+  ok : Result
+  refused : Result
+  added : Result → Result
+
+-- Counter reset and comparison. check_contracts.py compares these with the C.
+abbrev restart : ℕ → ℕ
+restart n = 0
+
+abbrev compared : ℕ → ℕ
+compared n = n
+
+run : ℕ → Events → Result
+run n end = ok
+run n (boundary xs) = run (restart n) xs
+run n (stage xs) = cond (leb 5 (compared n)) refused (added (run (suc n) xs))
+
+-- Independent contract counts DOWN. A header boundary costs nothing.
+policy : ℕ → Events → Result
+policy b end = ok
+policy b (boundary xs) = policy b xs
+policy zero (stage xs) = refused
+policy (suc b) (stage xs) = added (policy b xs)
+
+data Depth : Type 0 where
+  d0 d1 d2 d3 d4 d5 : Depth
+
+abbrev used : Depth → ℕ
+used d0 = 0
+used d1 = 1
+used d2 = 2
+used d3 = 3
+used d4 = 4
+used d5 = 5
+abbrev remaining : Depth → ℕ
+remaining d0 = 5
+remaining d1 = 4
+remaining d2 = 3
+remaining d3 = 2
+remaining d4 = 1
+remaining d5 = 0
+
+data Line : Type 0 where
+  stop : Line
+  more : Line → Line
+
+line : Line → Events
+line stop = end
+line (more xs) = stage (line xs)
+
+lexact : (xs : Line) (d : Depth) → run (used d) (line xs) ≡ policy (remaining d) (line xs)
+unfolding run policy line
+lexact stop d = refl
+lexact (more xs) d0 = rw (lexact xs d1) refl
+lexact (more xs) d1 = rw (lexact xs d2) refl
+lexact (more xs) d2 = rw (lexact xs d3) refl
+lexact (more xs) d3 = rw (lexact xs d4) refl
+lexact (more xs) d4 = rw (lexact xs d5) refl
+lexact (more xs) d5 = refl
+
+single : (xs : Line) → run 0 (line xs) ≡ policy 5 (line xs)
+single xs = lexact xs d0
+
+abbrev five : Events → Events
+five xs = stage (stage (stage (stage (stage xs))))
+legal : run 0 (five end) ≡ policy 5 (five end)
+unfolding run policy
+legal = refl
+
+abbrev pair : Events → Events
+pair xs = stage (stage (boundary xs))
+escape : run 0 (pair (pair (pair end))) ≡ added (added (added (added (added (added ok)))))
+unfolding run
+escape = refl

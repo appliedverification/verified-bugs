@@ -1,0 +1,71 @@
+-- At most five stages across the whole request. Code: curl 7.84.0.
+-- Expected: `bound` REJECTED at the header boundary; `six` is a concrete counterexample.
+from Prim.Native.Nat use ℕ, suc
+from native.Bool use leb
+from std.Bool use cond
+from Prim.Native.Nat use zero-le, suc-le-suc, ◌≤◌
+from std.Path use refl, ◌≡◌
+
+-- Arbitrary finite traces. A boundary starts another header on this request.
+data Events : Type 0 where
+  end : Events
+  boundary : Events → Events
+  stage : Events → Events
+
+-- Record every successful insertion before success or the first refusal.
+data Result : Type 0 where
+  ok : Result
+  refused : Result
+  added : Result → Result
+
+-- Counter reset and comparison. check_contracts.py compares these with the C.
+abbrev restart : ℕ → ℕ
+restart n = 0
+
+abbrev compared : ℕ → ℕ
+compared n = suc n
+
+run : ℕ → Events → Result
+run n end = ok
+run n (boundary xs) = run (restart n) xs
+run n (stage xs) = cond (leb 5 (compared n)) refused (added (run (suc n) xs))
+
+data Depth : Type 0 where
+  d0 d1 d2 d3 d4 d5 : Depth
+
+abbrev used : Depth → ℕ
+used d0 = 0
+used d1 = 1
+used d2 = 2
+used d3 = 3
+used d4 = 4
+used d5 = 5
+abbrev budget : Depth → ℕ
+budget d0 = 5
+budget d1 = 4
+budget d2 = 3
+budget d3 = 2
+budget d4 = 1
+budget d5 = 0
+
+accepted : Result → ℕ
+accepted ok = 0
+accepted refused = 0
+accepted (added r) = suc (accepted r)
+
+bound : (xs : Events) (d : Depth) → accepted (run (used d) xs) ≤ budget d
+unfolding accepted run
+bound end d = zero-le
+bound (boundary xs) d = bound xs d
+bound (stage xs) d0 = suc-le-suc (bound xs d1)
+bound (stage xs) d1 = suc-le-suc (bound xs d2)
+bound (stage xs) d2 = suc-le-suc (bound xs d3)
+bound (stage xs) d3 = suc-le-suc (bound xs d4)
+bound (stage xs) d4 = suc-le-suc (bound xs d5)
+bound (stage xs) d5 = zero-le
+
+abbrev pair : Events → Events
+pair xs = stage (stage (boundary xs))
+six : accepted (run 0 (pair (pair (pair end)))) ≡ 6
+unfolding accepted run
+six = refl

@@ -1,0 +1,475 @@
+from Prim.Native.Nat use ℕ, zero, suc
+from native.Bool use leb
+from std.Bool use cond
+from std.Path use refl, ◌≡◌
+
+-- Arbitrary finite traces. A boundary starts another header on this request.
+data Events : Type 0 where
+  end : Events
+  boundary : Events → Events
+  stage : Events → Events
+
+-- Record every successful insertion before success or the first refusal.
+data Result : Type 0 where
+  ok : Result
+  refused : Result
+  added : Result → Result
+
+-- Generated from the Clang AST of the upstream counter and comparison.
+abbrev restart : ℕ → ℕ
+restart n = n
+
+abbrev compared : ℕ → ℕ
+compared n = n
+
+run : ℕ → Events → Result
+run n end = ok
+run n (boundary xs) = run (restart n) xs
+run n (stage xs) = cond (leb 5 (compared n)) refused (added (run (suc n) xs))
+
+-- Independent contract counts DOWN. A header boundary costs nothing.
+policy : ℕ → Events → Result
+policy b end = ok
+policy b (boundary xs) = policy b xs
+policy zero (stage xs) = refused
+policy (suc b) (stage xs) = added (policy b xs)
+
+data Depth : Type 0 where
+  d0 d1 d2 d3 d4 d5 : Depth
+
+abbrev used : Depth → ℕ
+used d0 = 0
+used d1 = 1
+used d2 = 2
+used d3 = 3
+used d4 = 4
+used d5 = 5
+abbrev remaining : Depth → ℕ
+remaining d0 = 5
+remaining d1 = 4
+remaining d2 = 3
+remaining d3 = 2
+remaining d4 = 1
+remaining d5 = 0
+
+-- Safety at the cap, even across a header boundary.
+atCap : run 5 (boundary (stage end)) ≡ refused
+unfolding run
+atCap = refl
+
+exact : (xs : Events) (d : Depth) → run (used d) xs ≡ policy (remaining d) xs
+unfolding run policy
+exact end d = refl
+exact (boundary xs) d = exact xs d
+exact (stage xs) d0 = rw (exact xs d1) refl
+exact (stage xs) d1 = rw (exact xs d2) refl
+exact (stage xs) d2 = rw (exact xs d3) refl
+exact (stage xs) d3 = rw (exact xs d4) refl
+exact (stage xs) d4 = rw (exact xs d5) refl
+exact (stage xs) d5 = refl
+
+request : (xs : Events) → run 0 xs ≡ policy 5 xs
+request xs = exact xs d0
+
+-- Two consequences from a fresh request, independent of the inductive proof.
+abbrev five : Events → Events
+five xs = stage (stage (stage (stage (stage xs))))
+
+legal : run 0 (five end) ≡ policy 5 (five end)
+unfolding run policy
+legal = refl
+
+abbrev pair : Events → Events
+pair xs = stage (stage (boundary xs))
+
+capFromStart : run 0 (pair (pair (pair end))) ≡ policy 5 (pair (pair (pair end)))
+unfolding run policy
+capFromStart = refl
+
+fixture0 : run 0 (end) ≡ ok
+unfolding run
+fixture0 = refl
+
+fixture1 : run 0 (end) ≡ ok
+unfolding run
+fixture1 = refl
+
+fixture2 : run 0 (end) ≡ ok
+unfolding run
+fixture2 = refl
+
+fixture3 : run 0 (boundary (end)) ≡ ok
+unfolding run
+fixture3 = refl
+
+fixture4 : run 0 (boundary (end)) ≡ ok
+unfolding run
+fixture4 = refl
+
+fixture5 : run 0 (stage (end)) ≡ added (ok)
+unfolding run
+fixture5 = refl
+
+fixture6 : run 0 (stage (end)) ≡ added (ok)
+unfolding run
+fixture6 = refl
+
+fixture7 : run 0 (stage (end)) ≡ added (ok)
+unfolding run
+fixture7 = refl
+
+fixture8 : run 0 (boundary (stage (end))) ≡ added (ok)
+unfolding run
+fixture8 = refl
+
+fixture9 : run 0 (boundary (stage (end))) ≡ added (ok)
+unfolding run
+fixture9 = refl
+
+fixture10 : run 0 (stage (boundary (end))) ≡ added (ok)
+unfolding run
+fixture10 = refl
+
+fixture11 : run 0 (stage (boundary (end))) ≡ added (ok)
+unfolding run
+fixture11 = refl
+
+fixture12 : run 0 (stage (stage (end))) ≡ added (added (ok))
+unfolding run
+fixture12 = refl
+
+fixture13 : run 0 (stage (stage (end))) ≡ added (added (ok))
+unfolding run
+fixture13 = refl
+
+fixture14 : run 0 (stage (boundary (stage (end)))) ≡ added (added (ok))
+unfolding run
+fixture14 = refl
+
+fixture15 : run 0 (boundary (stage (stage (end)))) ≡ added (added (ok))
+unfolding run
+fixture15 = refl
+
+fixture16 : run 0 (boundary (stage (stage (end)))) ≡ added (added (ok))
+unfolding run
+fixture16 = refl
+
+fixture17 : run 0 (stage (boundary (stage (end)))) ≡ added (added (ok))
+unfolding run
+fixture17 = refl
+
+fixture18 : run 0 (stage (boundary (stage (end)))) ≡ added (added (ok))
+unfolding run
+fixture18 = refl
+
+fixture19 : run 0 (stage (stage (boundary (end)))) ≡ added (added (ok))
+unfolding run
+fixture19 = refl
+
+fixture20 : run 0 (stage (stage (boundary (end)))) ≡ added (added (ok))
+unfolding run
+fixture20 = refl
+
+fixture21 : run 0 (stage (stage (stage (end)))) ≡ added (added (added (ok)))
+unfolding run
+fixture21 = refl
+
+fixture22 : run 0 (stage (stage (stage (end)))) ≡ added (added (added (ok)))
+unfolding run
+fixture22 = refl
+
+fixture23 : run 0 (stage (boundary (stage (boundary (stage (end)))))) ≡ added (added (added (ok)))
+unfolding run
+fixture23 = refl
+
+fixture24 : run 0 (boundary (stage (stage (stage (end))))) ≡ added (added (added (ok)))
+unfolding run
+fixture24 = refl
+
+fixture25 : run 0 (boundary (stage (stage (stage (end))))) ≡ added (added (added (ok)))
+unfolding run
+fixture25 = refl
+
+fixture26 : run 0 (stage (boundary (stage (stage (end))))) ≡ added (added (added (ok)))
+unfolding run
+fixture26 = refl
+
+fixture27 : run 0 (stage (boundary (stage (stage (end))))) ≡ added (added (added (ok)))
+unfolding run
+fixture27 = refl
+
+fixture28 : run 0 (stage (stage (boundary (stage (end))))) ≡ added (added (added (ok)))
+unfolding run
+fixture28 = refl
+
+fixture29 : run 0 (stage (stage (boundary (stage (end))))) ≡ added (added (added (ok)))
+unfolding run
+fixture29 = refl
+
+fixture30 : run 0 (stage (stage (stage (boundary (end))))) ≡ added (added (added (ok)))
+unfolding run
+fixture30 = refl
+
+fixture31 : run 0 (stage (stage (stage (boundary (end))))) ≡ added (added (added (ok)))
+unfolding run
+fixture31 = refl
+
+fixture32 : run 0 (stage (stage (stage (stage (end))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture32 = refl
+
+fixture33 : run 0 (stage (stage (stage (stage (end))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture33 = refl
+
+fixture34 : run 0 (stage (boundary (stage (boundary (stage (boundary (stage (end)))))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture34 = refl
+
+fixture35 : run 0 (boundary (stage (stage (stage (stage (end)))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture35 = refl
+
+fixture36 : run 0 (boundary (stage (stage (stage (stage (end)))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture36 = refl
+
+fixture37 : run 0 (stage (boundary (stage (stage (stage (end)))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture37 = refl
+
+fixture38 : run 0 (stage (boundary (stage (stage (stage (end)))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture38 = refl
+
+fixture39 : run 0 (stage (stage (boundary (stage (stage (end)))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture39 = refl
+
+fixture40 : run 0 (stage (stage (boundary (stage (stage (end)))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture40 = refl
+
+fixture41 : run 0 (stage (stage (stage (boundary (stage (end)))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture41 = refl
+
+fixture42 : run 0 (stage (stage (stage (boundary (stage (end)))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture42 = refl
+
+fixture43 : run 0 (stage (stage (stage (stage (boundary (end)))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture43 = refl
+
+fixture44 : run 0 (stage (stage (stage (stage (boundary (end)))))) ≡ added (added (added (added (ok))))
+unfolding run
+fixture44 = refl
+
+fixture45 : run 0 (stage (stage (stage (stage (stage (end)))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture45 = refl
+
+fixture46 : run 0 (stage (stage (stage (stage (stage (end)))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture46 = refl
+
+fixture47 : run 0 (stage (boundary (stage (boundary (stage (boundary (stage (boundary (stage (end)))))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture47 = refl
+
+fixture48 : run 0 (boundary (stage (stage (stage (stage (stage (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture48 = refl
+
+fixture49 : run 0 (boundary (stage (stage (stage (stage (stage (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture49 = refl
+
+fixture50 : run 0 (stage (boundary (stage (stage (stage (stage (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture50 = refl
+
+fixture51 : run 0 (stage (boundary (stage (stage (stage (stage (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture51 = refl
+
+fixture52 : run 0 (stage (stage (boundary (stage (stage (stage (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture52 = refl
+
+fixture53 : run 0 (stage (stage (boundary (stage (stage (stage (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture53 = refl
+
+fixture54 : run 0 (stage (stage (stage (boundary (stage (stage (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture54 = refl
+
+fixture55 : run 0 (stage (stage (stage (boundary (stage (stage (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture55 = refl
+
+fixture56 : run 0 (stage (stage (stage (stage (boundary (stage (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture56 = refl
+
+fixture57 : run 0 (stage (stage (stage (stage (boundary (stage (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture57 = refl
+
+fixture58 : run 0 (stage (stage (stage (stage (stage (boundary (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture58 = refl
+
+fixture59 : run 0 (stage (stage (stage (stage (stage (boundary (end))))))) ≡ added (added (added (added (added (ok)))))
+unfolding run
+fixture59 = refl
+
+fixture60 : run 0 (stage (stage (stage (stage (stage (stage (end))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture60 = refl
+
+fixture61 : run 0 (stage (stage (stage (stage (stage (stage (end))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture61 = refl
+
+fixture62 : run 0 (stage (boundary (stage (boundary (stage (boundary (stage (boundary (stage (boundary (stage (end)))))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture62 = refl
+
+fixture63 : run 0 (boundary (stage (stage (stage (stage (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture63 = refl
+
+fixture64 : run 0 (boundary (stage (stage (stage (stage (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture64 = refl
+
+fixture65 : run 0 (stage (boundary (stage (stage (stage (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture65 = refl
+
+fixture66 : run 0 (stage (boundary (stage (stage (stage (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture66 = refl
+
+fixture67 : run 0 (stage (stage (boundary (stage (stage (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture67 = refl
+
+fixture68 : run 0 (stage (stage (boundary (stage (stage (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture68 = refl
+
+fixture69 : run 0 (stage (stage (stage (boundary (stage (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture69 = refl
+
+fixture70 : run 0 (stage (stage (stage (boundary (stage (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture70 = refl
+
+fixture71 : run 0 (stage (stage (stage (stage (boundary (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture71 = refl
+
+fixture72 : run 0 (stage (stage (stage (stage (boundary (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture72 = refl
+
+fixture73 : run 0 (stage (stage (stage (stage (stage (boundary (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture73 = refl
+
+fixture74 : run 0 (stage (stage (stage (stage (stage (boundary (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture74 = refl
+
+fixture75 : run 0 (stage (stage (stage (stage (stage (stage (boundary (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture75 = refl
+
+fixture76 : run 0 (stage (stage (stage (stage (stage (stage (boundary (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture76 = refl
+
+fixture77 : run 0 (stage (stage (stage (stage (stage (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture77 = refl
+
+fixture78 : run 0 (stage (stage (stage (stage (stage (stage (stage (end)))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture78 = refl
+
+fixture79 : run 0 (stage (boundary (stage (boundary (stage (boundary (stage (boundary (stage (boundary (stage (boundary (stage (end)))))))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture79 = refl
+
+fixture80 : run 0 (boundary (stage (stage (stage (stage (stage (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture80 = refl
+
+fixture81 : run 0 (boundary (stage (stage (stage (stage (stage (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture81 = refl
+
+fixture82 : run 0 (stage (boundary (stage (stage (stage (stage (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture82 = refl
+
+fixture83 : run 0 (stage (boundary (stage (stage (stage (stage (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture83 = refl
+
+fixture84 : run 0 (stage (stage (boundary (stage (stage (stage (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture84 = refl
+
+fixture85 : run 0 (stage (stage (boundary (stage (stage (stage (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture85 = refl
+
+fixture86 : run 0 (stage (stage (stage (boundary (stage (stage (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture86 = refl
+
+fixture87 : run 0 (stage (stage (stage (boundary (stage (stage (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture87 = refl
+
+fixture88 : run 0 (stage (stage (stage (stage (boundary (stage (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture88 = refl
+
+fixture89 : run 0 (stage (stage (stage (stage (boundary (stage (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture89 = refl
+
+fixture90 : run 0 (stage (stage (stage (stage (stage (boundary (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture90 = refl
+
+fixture91 : run 0 (stage (stage (stage (stage (stage (boundary (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture91 = refl
+
+fixture92 : run 0 (stage (stage (stage (stage (stage (stage (boundary (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture92 = refl
+
+fixture93 : run 0 (stage (stage (stage (stage (stage (stage (boundary (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture93 = refl
+
+fixture94 : run 0 (stage (stage (stage (stage (stage (stage (stage (boundary (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture94 = refl
+
+fixture95 : run 0 (stage (stage (stage (stage (stage (stage (stage (boundary (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture95 = refl
+
+fixture96 : run 0 (stage (stage (boundary (stage (stage (boundary (stage (stage (end))))))))) ≡ added (added (added (added (added (refused)))))
+unfolding run
+fixture96 = refl

@@ -1,0 +1,21 @@
+; One-token bucket. No spending between observations.
+(set-logic QF_LIA)
+(define-fun cap ((n Int)) Int (ite (< n 100) n 100))
+; State is milliseconds of credit. Discarding fractions rounds to full tokens.
+(define-fun lossy ((c Int) (d Int)) Int (ite (< (+ c d) 100) 0 100))
+(define-fun refill ((c Int) (d Int)) Int (cap (+ c d)))
+; A failed 90 ms poll returns to the empty state. Two periods suffice in one go.
+(assert (= (lossy 0 90) 0))
+(assert (= (lossy 0 180) 100))
+(check-sat)
+(declare-const c Int)
+(declare-const a Int)
+(declare-const b Int)
+(assert (and (<= 0 c) (<= c 100) (<= 0 a) (<= 0 b)))
+(push)
+(assert (distinct (refill (refill c a) b) (refill c (+ a b))))
+(check-sat)
+(pop)
+(assert (or (< (refill c a) 0) (> (refill c a) 100)
+            (and (>= (+ c a) 100) (< (refill c a) 100))))
+(check-sat)

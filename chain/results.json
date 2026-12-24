@@ -1,0 +1,5881 @@
+{
+  "first": {
+    "proof": "rejected",
+    "disagreements": [
+      45,
+      46,
+      48,
+      49,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "fixtures": [
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            6
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            6
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            6
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            6
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            6
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            6
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            7
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            7
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          7,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            7
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            7
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            6
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            6
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          6,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          6,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          7,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          7,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          7,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          7,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            6
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            6
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            7
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            7
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      }
+    ]
+  },
+  "before": {
+    "proof": "rejected",
+    "disagreements": [
+      45,
+      46,
+      48,
+      49,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "fixtures": [
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            6
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            6
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            6
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            6
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            6
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            6
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            7
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            7
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          7,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            7
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            7
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            6
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            6
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          6,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          6,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          7,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          7,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          7,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          7,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            6
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            6
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            7
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            7
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          6,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      }
+    ]
+  },
+  "after": {
+    "proof": "accepted",
+    "disagreements": [],
+    "fixtures": [
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          0,
+          "ok"
+        ],
+        "policy": [
+          0,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          1,
+          "ok"
+        ],
+        "policy": [
+          1,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          2,
+          "ok"
+        ],
+        "policy": [
+          2,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          3,
+          "ok"
+        ],
+        "policy": [
+          3,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          4,
+          "ok"
+        ],
+        "policy": [
+          4,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          5,
+          "ok"
+        ],
+        "policy": [
+          5,
+          "ok"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            6
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            6
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            6
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            6
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            6
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            6
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            7
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            7
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            0
+          ],
+          [
+            "C",
+            7
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            0
+          ],
+          [
+            "T",
+            7
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            1
+          ],
+          [
+            "C",
+            6
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            1
+          ],
+          [
+            "T",
+            6
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "T",
+            5
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            3
+          ],
+          [
+            "C",
+            4
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            4
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            4
+          ],
+          [
+            "C",
+            3
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            4
+          ],
+          [
+            "T",
+            3
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            5
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            5
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            6
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            6
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "T",
+            7
+          ],
+          [
+            "C",
+            0
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            7
+          ],
+          [
+            "T",
+            0
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      },
+      {
+        "headers": [
+          [
+            "C",
+            2
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "observed": [
+          5,
+          "refused"
+        ],
+        "policy": [
+          5,
+          "refused"
+        ]
+      }
+    ]
+  }
+}

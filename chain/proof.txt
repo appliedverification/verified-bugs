@@ -1,0 +1,87 @@
+from Prim.Native.Nat use ℕ, zero, suc
+from native.Bool use leb
+from std.Bool use cond
+from std.Path use refl, ◌≡◌
+
+-- Arbitrary finite traces. A boundary starts another header on this request.
+data Events : Type 0 where
+  end : Events
+  boundary : Events → Events
+  stage : Events → Events
+
+-- Record every successful insertion before success or the first refusal.
+data Result : Type 0 where
+  ok : Result
+  refused : Result
+  added : Result → Result
+
+-- Generated from the Clang AST of the upstream counter and comparison.
+abbrev restart : ℕ → ℕ
+restart n = @RESET@
+
+abbrev compared : ℕ → ℕ
+compared n = @COMPARE@
+
+run : ℕ → Events → Result
+run n end = ok
+run n (boundary xs) = run (restart n) xs
+run n (stage xs) = cond (leb @LIMIT@ (compared n)) refused (added (run (suc n) xs))
+
+-- Independent contract counts DOWN. A header boundary costs nothing.
+policy : ℕ → Events → Result
+policy b end = ok
+policy b (boundary xs) = policy b xs
+policy zero (stage xs) = refused
+policy (suc b) (stage xs) = added (policy b xs)
+
+data Depth : Type 0 where
+  d0 d1 d2 d3 d4 d5 : Depth
+
+abbrev used : Depth → ℕ
+used d0 = 0
+used d1 = 1
+used d2 = 2
+used d3 = 3
+used d4 = 4
+used d5 = 5
+abbrev remaining : Depth → ℕ
+remaining d0 = 5
+remaining d1 = 4
+remaining d2 = 3
+remaining d3 = 2
+remaining d4 = 1
+remaining d5 = 0
+
+-- Safety at the cap, even across a header boundary.
+atCap : run 5 (boundary (stage end)) ≡ refused
+unfolding run
+atCap = refl
+
+exact : (xs : Events) (d : Depth) → run (used d) xs ≡ policy (remaining d) xs
+unfolding run policy
+exact end d = refl
+exact (boundary xs) d = exact xs d
+exact (stage xs) d0 = rw (exact xs d1) refl
+exact (stage xs) d1 = rw (exact xs d2) refl
+exact (stage xs) d2 = rw (exact xs d3) refl
+exact (stage xs) d3 = rw (exact xs d4) refl
+exact (stage xs) d4 = rw (exact xs d5) refl
+exact (stage xs) d5 = refl
+
+request : (xs : Events) → run 0 xs ≡ policy 5 xs
+request xs = exact xs d0
+
+-- Two consequences from a fresh request, independent of the inductive proof.
+abbrev five : Events → Events
+five xs = stage (stage (stage (stage (stage xs))))
+
+legal : run 0 (five end) ≡ policy 5 (five end)
+unfolding run policy
+legal = refl
+
+abbrev pair : Events → Events
+pair xs = stage (stage (boundary xs))
+
+capFromStart : run 0 (pair (pair (pair end))) ≡ policy 5 (pair (pair (pair end)))
+unfolding run policy
+capFromStart = refl

@@ -1,0 +1,8 @@
+src/Lib.antt:72:23: RewriteNoOccurrence: in `lexact`: `rw`: no occurrence of the path's left endpoint in the goal. The path's other endpoint does occur in the goal: `← lexact xs d5` in the list rewrites that one. Else write the family yourself and transport, `subst (λ x. …) (sym e) t`. The search is in what the goal computes to. A call of which no clause has fired shows only its arguments, unless the list names its definition, as in `rw (e, d) t`. Looked for `run (used d5) (line xs)` in the goal `run (used d4) (line (more xs)) ≡ policy (remaining d4) (line (more xs))`
+  (looked inside `◌≡◌`, `run`, `line`, `cond`, `leb` and 4 more definitions)
+src/Lib.antt:75:1: DependsOnUnadmitted: 1 declaration that depends on `lexact`, which was rejected, was not checked: single
+src/Lib.antt:82:9: TypeMismatch: in `legal`: computed as far as they go, the two types differ only where one has `(added ok)` (expected) and the other has `refused` (found)
+  expected type `run 0 (five end) ≡ policy 5 (five end)`, but this has type `run 0 (five end) ≡ run 0 (five end)`
+src/Lib.antt: 12 declaration(s) admitted, 3 rejected, 0 with holes
+antt-project.json: library `chain-line-exact`: 1 module(s) (1 with errors), 12 declaration(s) admitted, 3 not, with 10 module(s) of its dependencies (10 elaborated); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 24 kernel item(s) of this library or of what it reaches
+antt-project.json: 1 library checked together: 1 module(s), 1 with errors, 12 declaration(s) admitted, 3 not, in 0.28 s

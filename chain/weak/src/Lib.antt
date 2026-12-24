@@ -1,0 +1,86 @@
+from Prim.Native.Nat use ℕ, suc, ◌≤◌, zero-le, suc-le-suc
+from native.Bool use leb
+from std.Bool use cond
+from std.Path use refl, ◌≡◌
+
+-- The curl 7.84.0 implementation from chain/first, left unchanged.
+data Events : Type 0 where
+  end : Events
+  boundary : Events → Events
+  stage : Events → Events
+
+data Result : Type 0 where
+  ok : Result
+  refused : Result
+  added : Result → Result
+
+abbrev restart : ℕ → ℕ
+restart n = 0
+
+abbrev compared : ℕ → ℕ
+compared n = suc n
+
+run : ℕ → Events → Result
+run n end = ok
+run n (boundary xs) = run (restart n) xs
+run n (stage xs) = cond (leb 5 (compared n)) refused (added (run (suc n) xs))
+
+-- A deliberately weaker trace: one header line, with no boundary event.
+data Line : Type 0 where
+  stop : Line
+  more : Line → Line
+
+line : Line → Events
+line stop = end
+line (more xs) = stage (line xs)
+
+accepted : Result → ℕ
+accepted ok = 0
+accepted refused = 0
+accepted (added r) = suc (accepted r)
+
+-- The only counter values reachable before a refusal.
+data Depth : Type 0 where
+  d0 d1 d2 d3 d4 : Depth
+
+used : Depth → ℕ
+used d0 = 0
+used d1 = 1
+used d2 = 2
+used d3 = 3
+used d4 = 4
+
+-- A loose budget for the old per-call counter from each reachable value.
+budget : Depth → ℕ
+budget d0 = 5
+budget d1 = 4
+budget d2 = 3
+budget d3 = 2
+budget d4 = 1
+
+bound : (d : Depth) (xs : Line) → accepted (run (used d) (line xs)) ≤ budget d
+unfolding accepted run line used budget
+bound d0 stop = zero-le
+bound d0 (more xs) = suc-le-suc (bound d1 xs)
+bound d1 stop = zero-le
+bound d1 (more xs) = suc-le-suc (bound d2 xs)
+bound d2 stop = zero-le
+bound d2 (more xs) = suc-le-suc (bound d3 xs)
+bound d3 stop = zero-le
+bound d3 (more xs) = suc-le-suc (bound d4 xs)
+bound d4 stop = zero-le
+bound d4 (more xs) = zero-le
+
+-- The plausible June 2022 security claim, scoped to one header line:
+-- no more than five stages are accepted.
+singleLineAtMostFive : (xs : Line) → accepted (run 0 (line xs)) ≤ 5
+unfolding used budget
+singleLineAtMostFive xs = bound d0 xs
+
+-- The blind spot: three header lines of two stages each are accepted.
+pair : Events → Events
+pair xs = stage (stage (boundary xs))
+
+escape : accepted (run 0 (pair (pair (pair end)))) ≡ 6
+unfolding accepted run pair
+escape = refl

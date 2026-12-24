@@ -1,0 +1,7 @@
+src/Lib.antt:59:25: TypeMismatch: in `bound`: expected type `accepted (run (used d) (boundary xs)) ≤ budget d`, but this has type `accepted (run (used d) xs) ≤ budget d`
+  computed as far as they go, the two types are `accepted (run 0 xs) ≤ budget d` (expected) and `accepted (run (used d) xs) ≤ budget d` (found)
+  `omega` may prove what is wanted; `omega h` also reads a term `h`
+  `budget d` computes no further: `budget` matches on `d`
+src/Lib.antt: 11 declaration(s) admitted, 1 rejected, 0 with holes
+antt-project.json: library `chain-request-cap`: 1 module(s) (1 with errors), 11 declaration(s) admitted, 1 not, with 10 module(s) of its dependencies (10 elaborated); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 26 kernel item(s) of this library or of what it reaches
+antt-project.json: 1 library checked together: 1 module(s), 1 with errors, 11 declaration(s) admitted, 1 not, in 0.82 s

@@ -1,0 +1,15 @@
+src/Lib.antt:58:9: TypeMismatch: in `atCap`: expected type `run 5 (boundary (stage end)) ≡ refused`, but this has type `run 5 (boundary (stage end)) ≡ run 5 (boundary (stage end))`
+  computed as far as they go, the two types are `Path Result (added ok) refused` (expected) and `Path Result (added ok) (added ok)` (found)
+src/Lib.antt:63:25: TypeMismatch: in `exact`: expected type `run (used d) (boundary xs) ≡ policy (remaining d) (boundary xs)`, but this has type `run (used d) xs ≡ policy (remaining d) xs`
+  computed as far as they go, the two types are `Path Result (run 0 xs) (policy (remaining d) xs)` (expected) and `Path Result (run (used d) xs) (policy (remaining d) xs)` (found)
+  `remaining d` computes no further: `remaining` matches on `d`
+src/Lib.antt:71:1: DependsOnUnadmitted: 1 declaration that depends on `exact`, which was rejected, was not checked: request
+src/Lib.antt:80:9: TypeMismatch: in `legal`: computed as far as they go, the two types differ only where one has `(added ok)` (expected) and the other has `refused` (found)
+  expected type `run 0 (five end) ≡ policy 5 (five end)`, but this has type `run 0 (five end) ≡ run 0 (five end)`
+src/Lib.antt:87:16: TypeMismatch: in `capFromStart`: computed as far as they go, the two types differ only where one has `refused` (expected) and the other has `(added ok)` (found)
+  as printed, the two types differ only where one has `policy 5 (pair (pair (pair end)))` (expected), right after `run 0 (pair (pair (pair end))) ≡`
+  and the other has `run 0 (pair (pair (pair end)))` (found)
+  expected type `run 0 (pair (pair (pair end))) ≡ policy 5 (pair (pair (pair end)))`, but this has type `run 0 (pair (pair (pair end))) ≡ run 0 (pair (pair (pair end)))`
+src/Lib.antt: 108 declaration(s) admitted, 5 rejected, 0 with holes
+antt-project.json: library `chain`: 1 module(s) (1 with errors), 108 declaration(s) admitted, 5 not, with 10 module(s) of its dependencies (10 elaborated); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 218 kernel item(s) of this library or of what it reaches
+antt-project.json: 1 library checked together: 1 module(s), 1 with errors, 108 declaration(s) admitted, 5 not, in 0.28 s
