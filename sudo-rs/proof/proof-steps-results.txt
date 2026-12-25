@@ -1,0 +1,156 @@
+# 1s limit, depth 0, split_vc: 31 of 149 left after 88s 
+# 2s limit, depth 2, split_vc,inline_goal: 14 of 149 left after 191s [24, 28, 71, 74, 75, 77, 81, 85, 103, 104, 106, 109, 117, 130]
+# 10s limit, depth 0, split_vc: 8 of 149 left after 252s [24, 28, 71, 75, 81, 103, 106, 130]
+# 5s limit, depth 4, inline_goal,split_vc: 8 of 149 left after 398s [24, 28, 71, 75, 81, 103, 106, 130]
+# 5s limit, depth 5, split_vc,inline_goal,split_all_full,introduce_premises: 6 of 149 left after 582s [24, 28, 81, 103, 106, 130]
+# 45s limit, depth 1, split_vc: 0 of 149 left after 733s []
+000 PROVED AliasTable | fmap_contains_key'vc | witness existence | Alt-Ergo,2.6.0
+001 PROVED AliasTable | fmap_get'vc | witness existence | Alt-Ergo,2.6.0
+002 PROVED AliasTable | unmut'vc | witness existence | Alt-Ergo,2.6.0
+003 PROVED AliasTable | prepending_doesnt_change_match'vc | loop invariant init | Alt-Ergo,2.6.0
+004 PROVED AliasTable | prepending_doesnt_change_match'vc | assertion | Alt-Ergo,2.6.0
+005 PROVED AliasTable | prepending_doesnt_change_match'vc | assertion | Z3,4.15.0,
+006 PROVED AliasTable | prepending_doesnt_change_match'vc | assertion | Z3,4.15.0,
+007 PROVED AliasTable | prepending_doesnt_change_match'vc | postcondition | Alt-Ergo,2.6.0
+008 PROVED AliasTable | prepending_doesnt_change_match'vc | loop invariant preservation | Alt-Ergo,2.6.0
+009 PROVED AliasTable | prepending_doesnt_change_match'vc | postcondition | Alt-Ergo,2.6.0
+010 PROVED AliasTable | prepending_doesnt_change_match'vc | postcondition | Alt-Ergo,2.6.0
+011 PROVED AliasTable | final_match_exists'vc | loop invariant init | Alt-Ergo,2.6.0
+012 PROVED AliasTable | final_match_exists'vc | postcondition | Alt-Ergo,2.6.0
+013 PROVED AliasTable | final_match_exists'vc | loop invariant preservation | Alt-Ergo,2.6.0
+014 PROVED AliasTable | final_match_exists'vc | postcondition | Alt-Ergo,2.6.0
+015 PROVED AliasTable | final_match_exists'vc | postcondition | Alt-Ergo,2.6.0
+016 PROVED AliasTable | get_aliases'vc | loop invariant init | Alt-Ergo,2.6.0
+017 PROVED AliasTable | get_aliases'vc | loop invariant init | Alt-Ergo,2.6.0
+018 PROVED AliasTable | get_aliases'vc | loop invariant init | Alt-Ergo,2.6.0
+019 PROVED AliasTable | get_aliases'vc | assertion | Alt-Ergo,2.6.0
+020 PROVED AliasTable | get_aliases'vc | assertion | Alt-Ergo,2.6.0
+021 PROVED AliasTable | get_aliases'vc | assertion | Z3,4.15.0,
+022 PROVED AliasTable | get_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+023 PROVED AliasTable | get_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+024 PROVED AliasTable | get_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+025 PROVED AliasTable | get_aliases'vc | assertion | Alt-Ergo,2.6.0
+026 PROVED AliasTable | get_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+027 PROVED AliasTable | get_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+028 PROVED AliasTable | get_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+029 PROVED AliasTable | get_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+030 PROVED AliasTable | get_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+031 PROVED AliasTable | get_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+032 PROVED AliasTable | get_aliases'vc | postcondition | Alt-Ergo,2.6.0
+033 PROVED AliasTable | get_aliases'vc | postcondition | Alt-Ergo,2.6.0
+034 PROVED AliasTable | get_aliases'vc | out of loop bounds | Alt-Ergo,2.6.0
+035 PROVED Correctness | demonstration'vc | precondition | Z3,4.15.0,
+036 PROVED Correctness | demonstration'vc | precondition | Alt-Ergo,2.6.0
+037 PROVED Correctness | demonstration'vc | precondition | Alt-Ergo,2.6.0
+038 PROVED Correctness | demonstration'vc | precondition | Alt-Ergo,2.6.0
+039 PROVED Correctness | demonstration'vc | precondition | Alt-Ergo,2.6.0
+040 PROVED Correctness | demonstration'vc | precondition | Alt-Ergo,2.6.0
+041 PROVED Correctness | demonstration'vc | precondition | Alt-Ergo,2.6.0
+042 PROVED Correctness | demonstration'vc | precondition | Alt-Ergo,2.6.0
+043 PROVED Correctness | demonstration'vc | assertion | Alt-Ergo,2.6.0
+044 PROVED Correctness | demonstration'vc | assertion | Alt-Ergo,2.6.0
+045 PROVED Correctness | demonstration'vc | assertion | Alt-Ergo,2.6.0
+046 PROVED Correctness | demonstration'vc | assertion | Alt-Ergo,2.6.0
+047 PROVED Correctness | demonstration'vc | assertion | Alt-Ergo,2.6.0
+048 PROVED Correctness | demonstration'vc | assertion | Alt-Ergo,2.6.0
+049 PROVED Correctness | demonstration'vc | assertion | Z3,4.15.0,
+050 PROVED Expansion | seqmap'vc | loop invariant init | Alt-Ergo,2.6.0
+051 PROVED Expansion | seqmap'vc | loop invariant init | Alt-Ergo,2.6.0
+052 PROVED Expansion | seqmap'vc | loop invariant preservation | Alt-Ergo,2.6.0
+053 PROVED Expansion | seqmap'vc | loop invariant preservation | Alt-Ergo,2.6.0
+054 PROVED Expansion | seqmap'vc | postcondition | Alt-Ergo,2.6.0
+055 PROVED Expansion | seqmap'vc | postcondition | Alt-Ergo,2.6.0
+056 PROVED Expansion | seqmap'vc | out of loop bounds | Alt-Ergo,2.6.0
+057 PROVED Expansion | flip_outcome'vc | postcondition | Z3,4.15.0,
+058 PROVED Expansion | flip_outcome'vc | postcondition | Z3,4.15.0,
+059 PROVED Expansion | flip_outcome'vc | postcondition | Z3,4.15.0,
+060 PROVED Expansion | flip_outcome'vc | postcondition | Alt-Ergo,2.6.0
+061 PROVED Expansion | expand_aliases'vc | loop invariant init | Alt-Ergo,2.6.0
+062 PROVED Expansion | expand_aliases'vc | witness existence | Z3,4.15.0,
+063 PROVED Expansion | expand_aliases'vc | postcondition | Alt-Ergo,2.6.0
+064 PROVED Expansion | expand_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+065 PROVED Expansion | expand_aliases'vc | unreachable point | Z3,4.15.0,
+066 PROVED Expansion | expand_aliases'vc | unreachable point | Alt-Ergo,2.6.0
+067 PROVED Expansion | expand_aliases'vc | loop invariant init | Alt-Ergo,2.6.0
+068 PROVED Expansion | expand_aliases'vc | loop invariant init | Alt-Ergo,2.6.0
+069 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+070 PROVED Expansion | expand_aliases'vc | precondition | Alt-Ergo,2.6.0
+071 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0 + Z3,4.15.0,
+072 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+073 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+074 PROVED Expansion | expand_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+075 PROVED Expansion | expand_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+076 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+077 PROVED Expansion | expand_aliases'vc | loop invariant preservation | Z3,4.15.0,
+078 PROVED Expansion | expand_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+079 PROVED Expansion | expand_aliases'vc | precondition | Alt-Ergo,2.6.0
+080 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+081 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+082 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+083 PROVED Expansion | expand_aliases'vc | assertion | Z3,4.15.0,
+084 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+085 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+086 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0 + Z3,4.15.0,
+087 PROVED Expansion | expand_aliases'vc | assertion | Z3,4.15.0,
+088 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+089 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+090 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+091 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+092 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+093 PROVED Expansion | expand_aliases'vc | assertion | Z3,4.15.0,
+094 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+095 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+096 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+097 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+098 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+099 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+100 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+101 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+102 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+103 PROVED Expansion | expand_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+104 PROVED Expansion | expand_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+105 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+106 PROVED Expansion | expand_aliases'vc | loop invariant preservation | Z3,4.15.0,
+107 PROVED Expansion | expand_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+108 PROVED Expansion | expand_aliases'vc | assertion | Alt-Ergo,2.6.0
+109 PROVED Expansion | expand_aliases'vc | postcondition | Z3,4.15.0,
+110 PROVED Expansion | expand_aliases'vc | postcondition | Alt-Ergo,2.6.0
+111 PROVED Expansion | expand_aliases'vc | out of loop bounds | Alt-Ergo,2.6.0
+112 PROVED Expansion | expand_all_aliases'vc | loop invariant init | Alt-Ergo,2.6.0
+113 PROVED Expansion | expand_all_aliases'vc | loop invariant init | Z3,4.15.0,
+114 PROVED Expansion | expand_all_aliases'vc | precondition | Z3,4.15.0,
+115 PROVED Expansion | expand_all_aliases'vc | precondition | Alt-Ergo,2.6.0
+116 PROVED Expansion | expand_all_aliases'vc | loop invariant preservation | Alt-Ergo,2.6.0
+117 PROVED Expansion | expand_all_aliases'vc | loop invariant preservation | Z3,4.15.0,
+118 PROVED Expansion | expand_all_aliases'vc | postcondition | Alt-Ergo,2.6.0
+119 PROVED Expansion | expand_all_aliases'vc | postcondition | Alt-Ergo,2.6.0
+120 PROVED Expansion | expand_all_aliases'vc | out of loop bounds | Alt-Ergo,2.6.0
+121 PROVED FindItem | find_item'vc | loop invariant init | Alt-Ergo,2.6.0
+122 PROVED FindItem | find_item'vc | loop invariant preservation | Alt-Ergo,2.6.0
+123 PROVED FindItem | find_item'vc | loop invariant preservation | Alt-Ergo,2.6.0
+124 PROVED FindItem | find_item'vc | loop invariant preservation | Alt-Ergo,2.6.0
+125 PROVED FindItem | find_item'vc | precondition | Alt-Ergo,2.6.0
+126 PROVED FindItem | find_item'vc | loop invariant preservation | Alt-Ergo,2.6.0
+127 PROVED FindItem | find_item'vc | loop invariant preservation | Alt-Ergo,2.6.0
+128 PROVED FindItem | find_item'vc | loop invariant init | Alt-Ergo,2.6.0
+129 PROVED FindItem | find_item'vc | loop invariant init | Alt-Ergo,2.6.0
+130 PROVED FindItem | find_item'vc | assertion | Alt-Ergo,2.6.0
+131 PROVED FindItem | find_item'vc | loop invariant preservation | Alt-Ergo,2.6.0
+132 PROVED FindItem | find_item'vc | loop invariant preservation | Alt-Ergo,2.6.0
+133 PROVED FindItem | find_item'vc | postcondition | Alt-Ergo,2.6.0
+134 PROVED FindItem | find_item'vc | out of loop bounds | Alt-Ergo,2.6.0
+135 PROVED WeakPermut | permut_commutes'vc | loop invariant init | Alt-Ergo,2.6.0
+136 PROVED WeakPermut | permut_commutes'vc | loop invariant init | Alt-Ergo,2.6.0
+137 PROVED WeakPermut | permut_commutes'vc | loop invariant init | Alt-Ergo,2.6.0
+138 PROVED WeakPermut | permut_commutes'vc | loop invariant init | Alt-Ergo,2.6.0
+139 PROVED WeakPermut | permut_commutes'vc | witness existence | Alt-Ergo,2.6.0
+140 PROVED WeakPermut | permut_commutes'vc | precondition | Alt-Ergo,2.6.0
+141 PROVED WeakPermut | permut_commutes'vc | precondition | Alt-Ergo,2.6.0
+142 PROVED WeakPermut | permut_commutes'vc | loop invariant preservation | Alt-Ergo,2.6.0
+143 PROVED WeakPermut | permut_commutes'vc | loop invariant preservation | Alt-Ergo,2.6.0
+144 PROVED WeakPermut | permut_commutes'vc | loop invariant preservation | Alt-Ergo,2.6.0
+145 PROVED WeakPermut | permut_commutes'vc | loop invariant preservation | Alt-Ergo,2.6.0
+146 PROVED WeakPermut | permut_commutes'vc | postcondition | Alt-Ergo,2.6.0
+147 PROVED WeakPermut | permut_commutes'vc | postcondition | Alt-Ergo,2.6.0
+148 PROVED WeakPermut | permut_commutes'vc | out of loop bounds | Alt-Ergo,2.6.0
+149 of 149 goals proved

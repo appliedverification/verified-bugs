@@ -1,0 +1,49 @@
+machine: Ubuntu 26.04.1 LTS aarch64
+== 6 members, rule: ALL, !%contractors ALL=(ALL:ALL) NOPASSWD: ALL
+  0.2.13-0ubuntu1: refused (exit 1)
+  0.2.13-0ubuntu1.3: refused (exit 1)
+  0.2.14-1ubuntu4: refused (exit 1)
+  0.2.16-1: refused (exit 1)
+  original: refused (exit 1)
+== 52 members, rule: ALL, !%contractors ALL=(ALL:ALL) NOPASSWD: ALL
+  0.2.13-0ubuntu1: refused (exit 1)
+  0.2.13-0ubuntu1.3: refused (exit 1)
+  0.2.14-1ubuntu4: refused (exit 1)
+  0.2.16-1: refused (exit 1)
+  original: refused (exit 1)
+== 53 members, rule: ALL, !%contractors ALL=(ALL:ALL) NOPASSWD: ALL
+  0.2.13-0ubuntu1: ALLOWED (exit 0)
+  0.2.13-0ubuntu1.3: refused (exit 1)
+  0.2.14-1ubuntu4: refused (exit 1)
+  0.2.16-1: refused (exit 1)
+  original: refused (exit 1)
+== 201 members, rule: ALL, !%contractors ALL=(ALL:ALL) NOPASSWD: ALL
+  0.2.13-0ubuntu1: ALLOWED (exit 0)
+  0.2.13-0ubuntu1.3: refused (exit 1)
+  0.2.14-1ubuntu4: refused (exit 1)
+  0.2.16-1: refused (exit 1)
+  original: refused (exit 1)
+== 6 members, rule: %contractors ALL=(ALL:ALL) NOPASSWD: ALL
+  0.2.13-0ubuntu1: ALLOWED (exit 0)
+  0.2.13-0ubuntu1.3: ALLOWED (exit 0)
+  0.2.14-1ubuntu4: ALLOWED (exit 0)
+  0.2.16-1: ALLOWED (exit 0)
+  original: ALLOWED (exit 0)
+== 53 members, rule: %contractors ALL=(ALL:ALL) NOPASSWD: ALL
+  0.2.13-0ubuntu1: refused (exit 1)
+  0.2.13-0ubuntu1.3: ALLOWED (exit 0)
+  0.2.14-1ubuntu4: ALLOWED (exit 0)
+  0.2.16-1: ALLOWED (exit 0)
+  original: ALLOWED (exit 0)
+== 53 members, same group by number, rule: ALL, !%#4242 ALL=(ALL:ALL) NOPASSWD: ALL
+  0.2.13-0ubuntu1: refused (exit 1)
+  0.2.13-0ubuntu1.3: refused (exit 1)
+  0.2.14-1ubuntu4: refused (exit 1)
+  0.2.16-1: refused (exit 1)
+  original: refused (exit 1)
+== 6 members, entries swapped, rule: !%contractors, ALL ALL=(ALL:ALL) NOPASSWD: ALL
+  0.2.13-0ubuntu1: ALLOWED (exit 0)
+  0.2.13-0ubuntu1.3: ALLOWED (exit 0)
+  0.2.14-1ubuntu4: ALLOWED (exit 0)
+  0.2.16-1: ALLOWED (exit 0)
+  original: ALLOWED (exit 0)

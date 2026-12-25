@@ -1,0 +1,2 @@
+491619 cases, 0 disagree with full expansion
+with a deliberate bug: 491619 cases, 55536 disagree with full expansion

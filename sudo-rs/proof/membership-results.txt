@@ -1,0 +1,19 @@
+000 FAILED AlwaysGivesUp | in_group'vc | exceptional postcondition | 
+001 PROVED AlwaysGivesUp_LooseRule | in_group'vc | exceptional postcondition | Alt-Ergo,2.6.0
+002 PROVED Fixed_0_2_14 | in_group'vc | loop invariant init | Alt-Ergo,2.6.0
+003 PROVED Fixed_0_2_14 | in_group'vc | postcondition | Alt-Ergo,2.6.0
+004 PROVED Fixed_0_2_14 | in_group'vc | postcondition | Alt-Ergo,2.6.0
+005 PROVED Fixed_0_2_14 | in_group'vc | exceptional postcondition | Alt-Ergo,2.6.0
+006 PROVED Fixed_0_2_14 | in_group'vc | loop variant decrease | Alt-Ergo,2.6.0
+007 PROVED Fixed_0_2_14 | in_group'vc | loop invariant preservation | Alt-Ergo,2.6.0
+008 FAILED Fixed_0_2_14 | in_group'vc | postcondition | Alt-Ergo,2.6.0
+009 PROVED OldIsWrong | wrong |  | Alt-Ergo,2.6.0
+010 PROVED OldIsWrong | wrong |  | Alt-Ergo,2.6.0
+011 FAILED Old_0_2_13 | in_group'vc | postcondition | Alt-Ergo,2.6.0
+012 PROVED Strict | in_group'vc | loop invariant init | Alt-Ergo,2.6.0
+013 PROVED Strict | in_group'vc | postcondition | Alt-Ergo,2.6.0
+014 PROVED Strict | in_group'vc | postcondition | Alt-Ergo,2.6.0
+015 PROVED Strict | in_group'vc | exceptional postcondition | Alt-Ergo,2.6.0
+016 PROVED Strict | in_group'vc | loop variant decrease | Alt-Ergo,2.6.0
+017 PROVED Strict | in_group'vc | loop invariant preservation | Alt-Ergo,2.6.0
+018 PROVED Strict | in_group'vc | exceptional postcondition | Alt-Ergo,2.6.0

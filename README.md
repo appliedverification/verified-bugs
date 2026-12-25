@@ -8,6 +8,10 @@ Can a contract written from public documentation distinguish a historical securi
 
 Run the commands in the study from this directory. A successful run reproduces the historical failures and checks the patched model. The C fixtures use dummy codecs and run offline. The checker verifies a model derived from selected C expressions. Its trust boundary includes the extractor and the surrounding handwritten logic.
 
+## 02 · What sudo-rs's proof takes as given
+
+[Read the study](sudo-rs/README.md) · [See the results](sudo-rs/linux/results.txt). A proved rule engine gave the wrong answer when a group lookup failed.
+
 ## How to read a result
 
 - **Policy** records what we expect from a fresh request.

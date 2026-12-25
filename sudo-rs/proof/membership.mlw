@@ -1,0 +1,132 @@
+(* Would a proof have caught the large-group bug? A model of sudo-rs's group check, written by us.
+   The rule: the answer must be the true one, and giving up needs a good reason.
+   Expected: Old_0_2_13, Fixed_0_2_14 and AlwaysGivesUp each fail one goal. The rest pass. *)
+
+module World
+  use int.Int
+  use option.Option
+
+  type name
+
+  (* The truth: each group's number, if the group exists, and the size of its entry. *)
+  function number_of name : option int
+  function entry_size name : int
+
+  (* The system can't answer for this group, for some reason other than space. *)
+  predicate broken name
+
+  type reply = Number int | NoSuchGroup | TooSmall | OtherError
+
+  (* What the operating system promises about its reply. *)
+  val ask (g: name) (space: int) : reply
+    ensures { match result with
+              | Number n    -> number_of g = Some n
+              | NoSuchGroup -> number_of g = None
+              | TooSmall    -> space < entry_size g
+              | OtherError  -> broken g
+              end }
+
+  (* mine: the numbers of the groups the user is in. *)
+  predicate member (mine: int -> bool) (g: name) =
+    match number_of g with Some n -> mine n | None -> false end
+end
+
+module Old_0_2_13
+  use int.Int
+  use option.Option
+  use World
+
+  let in_group (mine: int -> bool) (g: name) (space: int) : bool
+    ensures { result <-> member mine g }
+  = match ask g space with
+    | Number n -> mine n
+    | NoSuchGroup -> false
+    | TooSmall -> false
+    | OtherError -> false
+    end
+end
+
+(* A goal that isn't proved might still be true, so this proves that the old answer is wrong. *)
+module OldIsWrong
+  use int.Int
+  use option.Option
+  use World
+
+  function old_answer (mine: int -> bool) (r: reply) : bool =
+    match r with Number n -> mine n | _ -> false end
+
+  goal wrong: forall mine g n.
+    number_of g = Some n -> mine n -> member mine g /\ not (old_answer mine TooSmall)
+end
+
+module Fixed_0_2_14
+  use int.Int
+  use option.Option
+  use World
+  exception GiveUp
+
+  let in_group (mine: int -> bool) (g: name) (start limit: int) : bool
+    requires { 0 < start }
+    ensures { result <-> member mine g }
+    raises { GiveUp -> limit < entry_size g \/ broken g }
+  = let ref space = start in
+    while true do
+      invariant { 0 < space }
+      variant { limit - space }
+      match ask g space with
+      | Number n -> return mine n
+      | NoSuchGroup -> return false
+      | TooSmall -> if space > limit then raise GiveUp; space <- space * 2
+      | OtherError -> return false
+      end
+    done;
+    absurd
+end
+
+module Strict
+  use int.Int
+  use option.Option
+  use World
+  exception GiveUp
+
+  let in_group (mine: int -> bool) (g: name) (start limit: int) : bool
+    requires { 0 < start }
+    ensures { result <-> member mine g }
+    raises { GiveUp -> limit < entry_size g \/ broken g }
+  = let ref space = start in
+    while true do
+      invariant { 0 < space }
+      variant { limit - space }
+      match ask g space with
+      | Number n -> return mine n
+      | NoSuchGroup -> return false
+      | TooSmall -> if space > limit then raise GiveUp; space <- space * 2
+      | OtherError -> raise GiveUp
+      end
+    done;
+    absurd
+end
+
+(* Why giving up needs a reason. This check never answers. It passes a rule that only
+   covers the answers, and fails the rule used above. *)
+module AlwaysGivesUp_LooseRule
+  use int.Int
+  use World
+  exception GiveUp
+
+  let in_group (mine: int -> bool) (g: name) : bool
+    ensures { result <-> member mine g }
+    raises { GiveUp -> true }
+  = raise GiveUp
+end
+
+module AlwaysGivesUp
+  use int.Int
+  use World
+  exception GiveUp
+
+  let in_group (mine: int -> bool) (g: name) (limit: int) : bool
+    ensures { result <-> member mine g }
+    raises { GiveUp -> limit < entry_size g \/ broken g }
+  = raise GiveUp
+end
