@@ -1,0 +1,14 @@
+--- a/examples/zlib/deflate/src/lib.rt
++++ b/examples/zlib/deflate/src/lib.rt
+@@ -162,11 +162,5 @@
+     requires { specs.deflate_bound (length data.now) ≤ length out.old }
+     ensures { specs.Deflated data.now out.new result }
+ {
+-    if level > 0 {
+-        let len = encode(data, level, kernels, out);
+-        if len <= data.len() + 5 * (data.len() / 65535 + 1) {
+-            return len;
+-        }
+-    }
+     store(data, out)
+ }
